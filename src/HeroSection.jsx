@@ -81,10 +81,10 @@ const HeroSection = () => {
           </div>
 
           <div className="md:my-7 my-10 md:text-left text-center space-x-4">
-            <button className="text-white bg-orange md:px-6 md:py-2 px-8 py-3">
+            <button className="cursor-pointer text-white bg-orange md:px-6 md:py-2 px-8 py-3">
               Get Started
             </button>
-            <button className="text-white border-orange border-3 md:px-6 md:py-2 px-8 py-3 outline-0">
+            <button className="cursor-pointer text-white border-orange border-3 md:px-6 md:py-2 px-8 py-3 outline-0">
               Learn More
             </button>
           </div>

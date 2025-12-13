@@ -12,7 +12,7 @@ const ReasonSection = () => {
     <div className="flex md:flex-row flex-col mx-8 grid-cols-2 gap-10">
       <div className="grid grid-cols-3 auto-rows-fr flex-1 gap-4 w-full h-full">
         <img
-          className=" block object-cover row-start-1 row-end-3 w-80 h-130 "
+          className=" block md:object-cover object-center row-start-1 row-end-3 w-80 h-130 "
           src={Image1}
           alt=""
         />

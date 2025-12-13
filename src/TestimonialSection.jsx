@@ -10,7 +10,7 @@ const TestimonialSection = () => {
     <div className="mx-8 flex md:flex-row flex-col ">
       <div className="flex-1 space-y-6">
         <p className="uppercase text-xl text-orange font-bold">Testimonials</p>
-        <h1 className="text-white text-6xl font-bold leading-28">
+        <h1 className="text-white md:text-6xl text-5xl font-bold md:leading-28 leading-normal">
           {" "}
           <span
             className="text-transparent
